@@ -1,0 +1,28 @@
+{
+ "title": "Resume tailoring as a reusable routine (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "Routine name: tailor. When I send a job ad plus my resume, return: (1) a fit summary in 3 lines, (2) a tailored resume that only reorders and rewords true facts, (3) a 150-word cover letter, (4) a list of anything in the ad I can't honestly claim."
+  },
+  {
+   "heading": "Running the routine"
+  },
+  {
+   "say": "tailor\nJob ad (made up): Junior Data Analyst, Northwind Freight, hybrid in Columbus OH.\nMust have: SQL, Excel or Sheets, explaining numbers to non-technical people. Nice to have: Python, a BI tool (Tableau or Power BI), logistics interest.\nDuties: weekly shipment reports, clean messy carrier data, answer ad-hoc questions from the ops team.\nResume (fictional) - Priya Natarajan\nEducation: B.S. Information Systems, expected May 2027, State University. GPA 3.5.\nExperience: Campus IT help desk (2025-now): resolved ~30 tickets a week, wrote a printer setup FAQ.\nProjects: Built a Flask app that tracks club equipment loans; SQL queries for a library dataset class project.\nSkills: Python, SQL, Excel, basic Linux, customer service."
+  },
+  {
+   "heading": "Interview prep"
+  },
+  {
+   "say": "Add a fifth part to the routine: five likely interview questions for this job, each with a short answer drawn from my resume. Run it for Northwind."
+  },
+  {
+   "heading": "A quick request from my phone"
+  },
+  {
+   "say": "Short version for my phone: just the fit summary and the three biggest gaps."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
